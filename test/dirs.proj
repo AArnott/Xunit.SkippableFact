@@ -1,7 +1,6 @@
 <Project Sdk="Microsoft.Build.Traversal">
   <ItemGroup>
     <ProjectReference Include="**\*.csproj" Publish="false" />
-    <!-- This project validates the shipping assembly by running the NativeAOT compiler, so CI must publish it. -->
   </ItemGroup>
 
   <Target Name="GetNativeAOTTests" Returns="@(_NativeAOTTest)">
